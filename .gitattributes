@@ -2,3 +2,6 @@
 /application/third_party/** linguist-vendored=true
 
 /application/** linguist-detectable=true
+
+/application/views/admin/assets/js/plugin/ckeditor/** linguist-vendored=true
+/public/fonts/flaticon/** linguist-vendored=true
