@@ -1,0 +1,9 @@
+{
+    "name": "قالب ملیکا رضوانی",
+    "version": 1.2,
+    "author": {
+        "name": "دکتر محسن سجودی"
+    },
+    "thumbnail" : "assets/_thumbnail.png",
+    "cover": "assets/_cover.png"
+}

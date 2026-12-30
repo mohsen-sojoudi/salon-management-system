@@ -1,0 +1,24 @@
+﻿# Local configuration and secrets
+/application/config/config.php
+/application/config/database.php
+
+# Database backups and archives
+*.sql.zip
+*.sql.gz
+*.bak
+*.dump
+*.zip
+
+# Runtime files
+/application/cache/*
+!/application/cache/index.html
+/application/logs/*
+!/application/logs/index.html
+
+# Temporary and system files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
