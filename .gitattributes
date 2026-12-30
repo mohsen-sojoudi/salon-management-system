@@ -5,3 +5,5 @@
 
 /application/views/admin/assets/js/plugin/ckeditor/** linguist-vendored=true
 /public/fonts/flaticon/** linguist-vendored=true
+
+*.php linguist-language=PHP linguist-detectable=true linguist-vendored=false linguist-generated=false
